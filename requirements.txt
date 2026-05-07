@@ -1,0 +1,4 @@
+paramiko
+PyYAML
+requests
+mcp[cli]

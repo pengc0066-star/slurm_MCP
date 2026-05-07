@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slurm-hpc-mcp"
+version = "0.1.0"
+description = "A guarded MCP server for operating Slurm HPC clusters over SSH."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name" }
+]
+dependencies = [
+  "paramiko",
+  "requests",
+  "PyYAML",
+  "mcp[cli]"
+]
+
+[tool.setuptools]
+py-modules = ["mcp_hpc_server"]

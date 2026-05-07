@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Local IDE/editor files
+.idea/
+.vscode/
+
+# Local runtime outputs
+runs/
+logs/
+tmp/
+*.log
+
+# Local secrets or operator configs
+claude_desktop_config.json
+mcp.inspector.json
+*.pem
+*.key
+id_rsa
+id_ed25519

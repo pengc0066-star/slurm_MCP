@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "slurm-hpc": {
+      "type": "stdio",
+      "command": "<fill-python-executable>",
+      "args": [
+        "<fill-server-script-path>"
+      ],
+      "env": {
+        "SLURM_SSH_HOST": "<fill-slurm-host>",
+        "SLURM_SSH_PORT": "<fill-slurm-port>",
+        "SLURM_SSH_USERNAME": "<fill-slurm-username>",
+        "SLURM_SSH_KEY_PATH": "<fill-private-key-path>",
+        "SLURM_SSH_ALLOW_UNKNOWN_HOSTS": "true"
+      }
+    }
+  }
+}
