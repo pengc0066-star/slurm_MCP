@@ -1,4 +1,4 @@
 paramiko
 PyYAML
 requests
-mcp[cli]
+mcp[cli]<2
